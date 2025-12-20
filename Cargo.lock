@@ -42,6 +42,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "arrayvec"
+version = "0.7.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7c02d123df017efcdfbd739ef81735b36c5ba83ec3c59c80a9d7ecc718f92e50"
+
+[[package]]
 name = "autocfg"
 version = "1.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -79,6 +85,15 @@ name = "block"
 version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0d8c1fef690941d3e7788d328517591fecc684c084084702d6ff1641e993699a"
+
+[[package]]
+name = "bmp"
+version = "0.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "69985ff4f58085ac696454692d0b646a66ad1f9cc9be294c91dc51bb5df511ae"
+dependencies = [
+ "byteorder",
+]
 
 [[package]]
 name = "bumpalo"
@@ -366,6 +381,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d2fabcfbdc87f4758337ca535fb41a6d701b65693ce38287d856d1674551ec9b"
 
 [[package]]
+name = "gm8converter"
+version = "0.1.0"
+dependencies = [
+ "bmp",
+ "getopts",
+ "gm8decompiler",
+ "gm8exe",
+ "gml-parser",
+ "utf8-chars",
+]
+
+[[package]]
 name = "gm8decompiler"
 version = "2.2.0"
 dependencies = [
@@ -623,7 +650,7 @@ dependencies = [
 [[package]]
 name = "libsoundio-sys"
 version = "0.3.0"
-source = "git+https://github.com/Adamcake/udon#179830a6a143dd4e70b0613f688f1b3b2de78cc1"
+source = "git+https://github.com/Adamcake/udon#1ae3cdce620acdaa7996315c05a98a0f12ed8745"
 dependencies = [
  "cc",
  "cmake",
@@ -1288,7 +1315,7 @@ dependencies = [
 [[package]]
 name = "udon"
 version = "0.0.1"
-source = "git+https://github.com/Adamcake/udon#179830a6a143dd4e70b0613f688f1b3b2de78cc1"
+source = "git+https://github.com/Adamcake/udon#1ae3cdce620acdaa7996315c05a98a0f12ed8745"
 dependencies = [
  "libsoundio-sys",
  "serde",
@@ -1305,6 +1332,15 @@ name = "unicode-width"
 version = "0.1.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7dd6e30e90baa6f72411720665d41d89b9a3d039dc45b8faea1ddd07f617f6af"
+
+[[package]]
+name = "utf8-chars"
+version = "3.0.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ebe49e006d6df172d7f14794568a90fe41e05a1fa9e03dc276fa6da4bb747ec3"
+dependencies = [
+ "arrayvec",
+]
 
 [[package]]
 name = "vcpkg"
